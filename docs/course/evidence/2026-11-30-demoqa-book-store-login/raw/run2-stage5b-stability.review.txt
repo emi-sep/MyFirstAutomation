@@ -1,0 +1,32 @@
+npx.cmd : ◇ injected env (3) from .env
+At line:2 char:1
++ & npx.cmd playwright test tests/ui/smoke/book-store-login/TC9-book-st ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (◇ injected env (3) from .env:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Running 5 tests using 4 workers
+
+(node:34040) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15336) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:11372) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:13308) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+◇ injected env (0) from .env
+  ok 4 [chromium] › tests\ui\smoke\book-store-login\TC9-book-store-login.spec.ts:11:7 › BookStoreLogin › TC9: Log in to the Book Store with a registered user @smoke @mutates-data (21.3s)
+(node:39476) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+  ok 1 [chromium] › tests\ui\smoke\book-store-login\TC9-book-store-login.spec.ts:11:7 › BookStoreLogin › TC9: Log in to the Book Store with a registered user @smoke @mutates-data (27.8s)
+  ok 2 [chromium] › tests\ui\smoke\book-store-login\TC9-book-store-login.spec.ts:11:7 › BookStoreLogin › TC9: Log in to the Book Store with a registered user @smoke @mutates-data (29.8s)
+  ok 3 [chromium] › tests\ui\smoke\book-store-login\TC9-book-store-login.spec.ts:11:7 › BookStoreLogin › TC9: Log in to the Book Store with a registered user @smoke @mutates-data (30.4s)
+  ok 5 [chromium] › tests\ui\smoke\book-store-login\TC9-book-store-login.spec.ts:11:7 › BookStoreLogin › TC9: Log in to the Book Store with a registered user @smoke @mutates-data (20.0s)
+
+  5 passed (44.6s)

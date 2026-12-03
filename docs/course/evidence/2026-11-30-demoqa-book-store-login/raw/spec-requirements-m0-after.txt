@@ -1,0 +1,28 @@
+No separate Skill activation/transcript mechanism was available in this environment. This file therefore does not claim to be a tool-generated raw transcript. The M0 assessment was directly applied from `.agents/skills/spec-requirements-standard/SKILL.md`; its results are recorded in `run1-specify.md`, Section 3. No tool output has been fabricated.
+
+Direct M0 result:
+File: docs/test-cases/demoqa/book-store-login-test-cases.md
+TC9  100%  Ready
+Average: 100% (targeted TC9 assessment only)
+Ready: 1/1
+Most frequent gaps: none
+Recommended next mode: M4 handoff prepared for TC9; preserve execution checks and stop conditions for Run 2.
+
+Rule results:
+Q1 PASS — user supplied High priority and justification; requirement ID is recorded as none with the derived AC identified.
+Q2 PASS — objective states behavior and purpose.
+Q3 PASS — fixture provisions a unique API-authorized user and empty collection per test; the browser begins without UI authentication.
+Q4 PASS — username, generated secret password, and environment values have classes and sources.
+Q5 PASS — route navigation and credential submission are separate functional steps.
+Q6 PASS — success oracle specifies exact path `/profile`, the exact Logout control, and profile username text equal to `{username}`; expected outcomes are labeled derived and not live verified.
+Q7 PASS — no ambiguous alternative outcome is specified.
+Q8 PASS — the route and controls have source locators; `#userName-value` targets the visible username element. The value comparison is a specified oracle but is not yet implemented or live verified.
+Q9 PASS — fixture deletes only its created account and disposes its API context; per-test browser context teardown is scoped.
+Q10 PASS — fixture generates a unique account for this test and cleans up only that resource.
+Q11 PASS — steps use relative `/login` navigation; environment values are classified separately.
+Q12 PASS — Partial status includes the profile-component exposure gap and a no-bypass verification workaround.
+Q13 PASS — step numbering and `{username}`/`{password}` references are valid.
+
+Score calculation: Q1–Q13 total weight 31; all rule weights passed; 31/31 × 100 = 100%. No unresolved specification TBDs remain. Runtime confirmation of AC1 is pending execution evidence, and login bot-protection behavior is an explicit execution risk rather than a missing specification value.
+
+Reclassification: the specified `/profile`, Logout, and username equality outcomes remain exact AC1 expectations to be checked during Run 2; they do not need to be observed before the test case can be specified. CAPTCHA was not observed during account creation per the user's report; login-specific behavior remains unknown and is covered by the stop condition in TC9.

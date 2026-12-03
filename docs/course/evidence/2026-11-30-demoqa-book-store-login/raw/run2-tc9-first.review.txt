@@ -1,0 +1,54 @@
+npx.cmd : ◇ injected env (3) from .env
+At line:2 char:1
++ & npx.cmd playwright test tests/ui/smoke/book-store-login/TC9-book-st ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (◇ injected env (3) from .env:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Running 1 test using 1 worker
+
+(node:8828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+◇ injected env (0) from .env
+  x  1 [chromium] › tests\ui\smoke\book-store-login\TC9-book-store-login.spec.ts:11:7 › BookStoreLogin › TC9: Log in to the Book Store with a registered user @smoke @mutates-data (2.7s)
+
+
+  1) [chromium] › tests\ui\smoke\book-store-login\TC9-book-store-login.spec.ts:11:7 › BookStoreLogin › TC9: Log in to the Book Store with a registered user @smoke @mutates-data 
+
+    AggregateError: apiRequestContext.post: connect EACCES 2a01:7e00::f03c:92ff:feeb:cfb1:443
+    connect EACCES 176.58.101.124:443
+    Call log:
+      - → POST https://demoqa.com/Account/v1/User
+        - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36
+        - accept: */*
+        - accept-encoding: gzip,deflate,br
+        - content-type: application/json
+        - content-length: 69
+
+
+       at ..\src\sites\demoqa\api\client\ApiClient.ts:18
+
+      16 |
+      17 |   async post<TResponse>(path: string, body: unknown, expectedStatus = 200): Promise<TResponse> {
+    > 18 |     const response = await this.request.post(path, {
+         |                                         ^
+      19 |       data: body,
+      20 |       headers: this.headers()
+      21 |     });
+        at ApiClient.post (<repo-root>\src\sites\demoqa\api\client\ApiClient.ts:18:41)
+        at AccountController.createUser (<repo-root>\src\sites\demoqa\api\controllers\AccountController.ts:53:40)
+        at Object.demoQaActor (<repo-root>\src\sites\demoqa\tests\fixtures.ts:77:29)
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\ui-smoke-book-store-login--10bd3-ith-a-registered-user-smoke-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results\ui-smoke-book-store-login--10bd3-ith-a-registered-user-smoke-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\ui-smoke-book-store-login--10bd3-ith-a-registered-user-smoke-chromium\error-context.md
+
+  1 failed
+    [chromium] › tests\ui\smoke\book-store-login\TC9-book-store-login.spec.ts:11:7 › BookStoreLogin › TC9: Log in to the Book Store with a registered user @smoke @mutates-data 

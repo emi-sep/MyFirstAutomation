@@ -1,4 +1,4 @@
-import type { Page } from '@playwright/test';
+import type { Locator, Page } from '@playwright/test';
 import { ProfileElements } from '@sites/demoqa/ui/elements/ProfileElements';
 
 export class ProfileCollection {
@@ -6,6 +6,10 @@ export class ProfileCollection {
 
   constructor(private readonly page: Page) {
     this.elements = new ProfileElements(page);
+  }
+
+  get username(): Locator {
+    return this.elements.username;
   }
 
   async open(): Promise<void> {

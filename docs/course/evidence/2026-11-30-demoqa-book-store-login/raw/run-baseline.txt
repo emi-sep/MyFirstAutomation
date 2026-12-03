@@ -1,0 +1,22 @@
+Run 2 baseline evidence — captured 2026-12-01 local time
+
+Command: npm run typecheck
+Exit code: 1
+PowerShell output (verbatim):
+npm : File [Node.js installation]\npm.ps1 cannot be loaded because running scripts is disabled on this system. For 
+more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:2 char:1
++ npm run typecheck
++ ~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+
+Command: npm.cmd run typecheck
+Exit code: 0
+Output (verbatim):
+
+> webauto@1.0.0 typecheck
+> tsc --noEmit
+
+
+Playwright baseline: NOT RUN. The only DemoQA specs present are tests/ui/smoke/books/TC02-add-book-to-collection.spec.ts and tests/ui/smoke/books/TC08-delete-specific-book-from-collection.spec.ts. The Run 2 scope expressly excludes TC02 and TC08; no safe DemoQA baseline candidate remains. No Playwright tests were executed.

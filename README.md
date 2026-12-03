@@ -79,10 +79,12 @@ Commands are taken from `package.json`:
 |   `-- ui/pages/                SauceDemo BasePage, LoginPage, InventoryPage
 |-- tests/ui/smoke/
 |   |-- books/                   DemoQA TC02 add and TC08 delete scenarios
+|   |-- book-store-login/         DemoQA TC9 Book Store login scenario
 |   |-- cart/                    TC7 add/remove product
 |   |-- inventory/               TC2 through TC6 inventory scenarios
 |   `-- login/                   TC1 login and inventory access
-|-- docs/test-cases/demoqa/      Book Store TC02 and TC08 requirements
+|-- docs/course/evidence/        Course lifecycle evidence, including TC9
+|-- docs/test-cases/demoqa/      Book Store TC02, TC08, and TC9 requirements
 |-- docs/evidence/               API verification and test execution evidence
 |-- .env.example
 |-- AGENTS.md
@@ -149,7 +151,7 @@ test('allows an authenticated user to access the inventory page', async ({ authe
 
 ### Test Organization
 
-Playwright discovers tests under `tests/`. Smoke specifications are organized under `tests/ui/smoke/{feature}/`, with one TC spec per scenario across the `login`, `inventory`, `cart`, and `books` features. Filenames and test titles carry matching TC IDs, and functional phases use `test.step()`.
+Playwright discovers tests under `tests/`. Smoke specifications are organized under `tests/ui/smoke/{feature}/`, with one TC spec per scenario across the `login`, `inventory`, `cart`, `books`, and `book-store-login` features. Filenames and test titles carry matching TC IDs, and functional phases use `test.step()`.
 
 The `spec-standards` Skill owns the required path and naming standard `tests/ui/{suite}/{feature}/TC{N}-{short-name}.spec.ts`, TC-prefixed titles, feature-matching describe names, and meaningful `test.step()` phases. The two DemoQA filenames retain the assignment's explicitly requested zero-padded `TC02` and `TC08` identifiers.
 
